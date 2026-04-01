@@ -1,0 +1,43 @@
+# 🔹 Virtual Environment
+venv/
+env/
+
+# 🔹 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Model files (DO NOT upload)
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# 🔹 Dataset / Archive folders
+archive/
+data/
+dataset/
+
+# 🔹 System files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+# 🔹 Logs
+*.log
+
+# 🔹 Large media files (optional)
+*.mp4
+*.avi
+*.mov
+
+# 🔹 Temporary files
+*.tmp
+*.temp
+
+# 🔹 Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
